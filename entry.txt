@@ -1,0 +1,4 @@
+Name: Last Shift at the Lighthouse
+Hook: You are the last keeper of a lighthouse guiding ships that should not exist.
+Core loop: In the first 30 seconds you light the lamp, choose which ship to guide, and decide which warning to ignore.
+Why replay: Every run reshuffles the ships, the fog, and the warnings, so no two nights end the same way.
